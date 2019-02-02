@@ -1,0 +1,2 @@
+Welcome to the Braille-generator wiki!
+![](https://www.google.com/search?q=braille+generator&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiNx_DDyJ3gAhXXSH0KHcxTDuUQ_AUIDygC&biw=1536&bih=754#imgrc=nn5Vdvhzp1mVIM:)
